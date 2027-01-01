@@ -1,8 +1,8 @@
-"""Verify the shipped chess projects or a fresh pair of 3MF exports.
+"""Verify the editable Forma project and optionally inspect its sliced toolpaths.
 
 Run python tests/verify.py [directory] from the repository root.
-Use --quick for the standard-library-only subset and -v for individual measurements.
-All checks are read-only and use the contents of the 3MF files.
+Use --quick for editable-only checks and -v for individual measurements.
+Full checks use a temporary Studio export unless --sliced is specified.
 """
 
 import argparse
@@ -17,8 +17,8 @@ import xml.etree.ElementTree as ET
 import zipfile
 from pathlib import Path
 
+ROOT = Path(__file__).resolve().parents[1]
 PROJECT = "START HERE - Chess.3mf"
-PRINT = "PRINT - Chess - P1S 0.4 - SuperTack.gcode.3mf"
 
 
 # For each plate, object count, filament slots, and the pause Z sequence.
@@ -110,26 +110,18 @@ def objects(model):
 def tower(gcode, number):
     settings = dict(re.findall(r"(?m)^; prime_tower_(\w+) = (\S+)", gcode))
     assert settings["rib_wall"] == "0", number
-    if number == 11:
-        assert (
-            settings["width"] == "28"
-            and settings["infill_gap"] == "100%"
-            and settings["line_width"] == "0.42"
-        )
-    else:
-        assert settings["width"] == "55", number
+    assert settings["width"] == "55", number
 
 
-def manifest(orig, f):
-    """Cross-check the editable profile, packed paths, insert events and AMS roles."""
-    assert f.testzip() is None
-    assert len([k for k in f.namelist() if k.endswith(".gcode")]) == 12 and not any(
-        k.startswith("3D/Objects/") for k in f.namelist()
-    )
+def editable(orig):
+    """Validate profiles, model assignments and pauses without running Studio."""
     assert orig.testzip() is None and not any(k.endswith("gcode") for k in orig.namelist())
     cfg = json.loads(orig.read("Metadata/project_settings.config"))
-    pause = cfg["machine_pause_gcode"]
-    assert "G1 Z80 F720" in pause and "G1 Z-80 F600" in pause and "M400 U1" in pause
+    assert cfg["printer_model"] == "Bambu Lab P1S"
+    assert cfg["nozzle_diameter"] == ["0.4"] and cfg["curr_bed_type"] == "Supertack Plate"
+    assert cfg["machine_pause_gcode"] == "M400 U1"
+    assert cfg["different_settings_to_system"][-1] == ""
+    assert cfg["prime_tower_width"] == "55" and cfg["prime_tower_rib_wall"] == "0"
     assert (
         cfg["additional_cooling_fan_speed"] == ["0"] * 4
         and cfg["supertack_plate_temp"] == ["45"] * 4
@@ -138,24 +130,51 @@ def manifest(orig, f):
     objects(pr)
     plates = pr.findall("plate")
     events = ET.fromstring(orig.read("Metadata/custom_gcode_per_layer.xml")).findall("plate")
-    slices = ET.fromstring(f.read("Metadata/slice_info.config")).findall("plate")
-    assert len(slices) == len(events) == len(plates) == 12
+    assert len(events) == len(plates) == len(PLATES)
     assert cfg["filament_ids"] == ["GFA01"] * 3 + ["GFG00"]
+    assert cfg["filament_type"] == ["PLA", "PLA", "PLA", "PETG"]
+    assert cfg["filament_colour"][3] == "#3385D6"
     assert cfg["enable_prime_tower"] == "1" and cfg["flush_multiplier"] == ["1"]
     assert cfg["flush_into_infill"] == cfg["flush_into_support"] == cfg["flush_into_objects"] == "0"
+    models = {obj.get("id"): obj for obj in pr.findall("object")}
+    assert len(models) == 21
+    for i, (plate, event, expected) in enumerate(zip(plates, events, PLATES), 1):
+        count, slots, pause_z = expected
+        assert int(meta(plate)["plater_id"]) == int(event.find("plate_info").get("id")) == i
+        (pause,) = event.findall("layer")
+        assert pause.get("gcode") == "M400 U1" and float(pause.get("top_z")) == pause_z[2], i
+        instances = plate.findall("model_instance")
+        assert len(instances) == count, i
+        used = set()
+        for instance in instances:
+            oid = meta(instance)["object_id"]
+            assert orig.getinfo(f"3D/Objects/object_{oid}.model").file_size > 0
+            obj = models[oid]
+            for part in obj.findall("part[@subtype='normal_part']"):
+                used.add(int(meta(part)["extruder"]))
+            if i in (8, 11):
+                settings = meta(obj)
+                assert settings["enable_support"] == "1"
+                assert settings["support_filament"] == settings["extruder"]
+                used.add(int(settings["support_interface_filament"]))
+        assert used == slots, (i, used)
+
+
+def manifest(f):
+    """Check all twelve emitted toolpaths against the validated project settings."""
+    assert f.testzip() is None
+    assert len([k for k in f.namelist() if k.endswith(".gcode")]) == 12 and not any(
+        k.startswith("3D/Objects/") for k in f.namelist()
+    )
+    slices = ET.fromstring(f.read("Metadata/slice_info.config")).findall("plate")
+    assert len(slices) == len(PLATES)
     out = []
-    for ix, (pn, e, s) in enumerate(zip(plates, events, slices)):
+    for ix, s in enumerate(slices):
         i = ix + 1
         expected_count, slots, pause_z = PLATES[ix]
         m = meta(s)
-        assert (
-            int(m["index"])
-            == int(meta(pn)["plater_id"])
-            == int(e.find("plate_info").get("id"))
-            == i
-        )
+        assert int(m["index"]) == i
         assert m["outside"] == "false"
-        assert len(e.findall("layer")) == 1
         count = len(s.findall("object"))
         assert count == expected_count and all(
             o.get("skipped") == "false" for o in s.findall("object")
@@ -173,7 +192,9 @@ def manifest(orig, f):
         g = payload.decode()
         assert "; printer_model = Bambu Lab P1S" in g, i
         tower(g, i)
-        assert g.count(pause) == g.splitlines().count("M400 U1") == 1
+        assert g.splitlines().count("M400 U1") == 1
+        assert "; PAUSE_PRINTING\nM400 U1\n" in g, (i, "Expected stock P1S pause")
+        assert "; machine_pause_gcode = M400 U1\n" in g, i
         layers = g.split("; CHANGE_LAYER")[1:]
         z = [round(float(t), 3) for t in re.findall("Z_HEIGHT: ([0-9.]+)", g)]
         assert len(z) == len(layers)
@@ -181,7 +202,6 @@ def manifest(orig, f):
         n = int(s.find("pause_list/pause").get("layer"))
         assert "M400 U1" in layers[n - 1]
         assert (n, *z[n - 2 : n + 1]) == pause_z, (i, n, z[n - 2 : n + 1])
-        assert float(e.find("layer").get("top_z")) == z[n - 1]
         assert not re.search(r"(?m)^M106 P2 S[1-9]", g[g.index("; CHANGE_LAYER") :])
         support = m["support_used"] == "true"
         assert support == (i in (8, 11))
@@ -230,41 +250,60 @@ def suite():
 
 
 def main():
+    sys.path.insert(0, str(ROOT))
+    from src.slice import DEFAULT_STUDIO, temporary_slice
+
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument(
         "directory",
         type=Path,
         nargs="?",
-        default=Path(__file__).resolve().parents[1],
-        help="Directory with the two projects",
+        default=ROOT,
+        help="Directory containing the editable 3MF",
     )
-    parser.add_argument(
+    mode = parser.add_mutually_exclusive_group()
+    mode.add_argument(
         "--quick",
         action="store_true",
-        help="Check metadata, G-code, pause and material settings without sampling geometry",
+        help="Check the editable project with standard Python and no slicer",
     )
+    mode.add_argument("--studio", type=Path, help="Override the Bambu Studio executable")
+    mode.add_argument("--sliced", type=Path, help="Inspect an existing full Studio export instead")
     parser.add_argument("-v", "--verbose", action="store_true", help="Show all measurements")
     args = parser.parse_args()
     if not __debug__:
         parser.error("Tests require assertions. Run Python without -O.")
-    project, job = args.directory / PROJECT, args.directory / PRINT
-    for p in (project, job):
-        if not p.is_file():
-            parser.error(f"Missing file {p}")
-        if not zipfile.is_zipfile(p):
-            parser.error(f"{p} is not a 3MF archive. If using Git LFS, run git lfs pull.")
-    with zipfile.ZipFile(project) as a, zipfile.ZipFile(job) as f:
-        rows = manifest(a, f)
-    totals(rows)
-    print(
-        "PASS. Profiles, checksums, inserts, filament assignments and knight flushes on 12 plates.",
-        flush=True,
-    )
+    project = args.directory / PROJECT
+    if not project.is_file():
+        parser.error(f"Missing file {project}")
+    if not zipfile.is_zipfile(project):
+        parser.error(f"{project} is not a 3MF archive. If using Git LFS, run git lfs pull.")
+    with zipfile.ZipFile(project) as source:
+        editable(source)
+    print("PASS. Editable project, profiles, inserts and AMS assignments on 12 plates.", flush=True)
     if args.quick:
         return
+    if args.sliced is not None:
+        if not zipfile.is_zipfile(args.sliced):
+            parser.error(f"Missing or invalid export {args.sliced}")
+        source = contextlib.nullcontext(args.sliced)
+    else:
+        source = temporary_slice(project, args.studio or DEFAULT_STUDIO)
+    with source as job:
+        verify_export(job, args.verbose)
+
+
+def verify_export(job, verbose):
+    with zipfile.ZipFile(job) as export:
+        rows = manifest(export)
+    totals(rows)
+    print(
+        "PASS. Checksums, insert layers, filament assignments and knight flushes on 12 plates.",
+        flush=True,
+    )
     for name, test in suite():
         print(f"Checking {name.lower()}...", flush=True)
-        if args.verbose:
+        if verbose:
             test(job)
         else:
             report = io.StringIO()

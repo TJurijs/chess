@@ -1,8 +1,8 @@
 [
   {
     "id": 1,
-    "name": "01 Board joint test - draft and dark PLA",
-    "seconds": 3991,
+    "name": "01 Board joint test - Draft + any PLA",
+    "seconds": 3976,
     "pauses": [
       21
     ],
@@ -26,7 +26,7 @@
   {
     "id": 2,
     "name": "02 Base test - M10 M12 M16",
-    "seconds": 4525,
+    "seconds": 4510,
     "pauses": [
       121
     ],
@@ -50,7 +50,7 @@
   {
     "id": 3,
     "name": "03 Board lower left - checks UP - marks DOWN",
-    "seconds": 19779,
+    "seconds": 19762,
     "pauses": [
       21
     ],
@@ -74,7 +74,7 @@
   {
     "id": 4,
     "name": "04 Board lower right - checks DOWN - marks UP",
-    "seconds": 19790,
+    "seconds": 19775,
     "pauses": [
       21
     ],
@@ -98,7 +98,7 @@
   {
     "id": 5,
     "name": "05 Board upper left - checks DOWN - marks UP",
-    "seconds": 19788,
+    "seconds": 19776,
     "pauses": [
       21
     ],
@@ -122,7 +122,7 @@
   {
     "id": 6,
     "name": "06 Board upper right - checks UP - marks DOWN",
-    "seconds": 19778,
+    "seconds": 19763,
     "pauses": [
       21
     ],
@@ -146,7 +146,7 @@
   {
     "id": 7,
     "name": "07 Light pawns, rooks and bishops",
-    "seconds": 25086,
+    "seconds": 25072,
     "pauses": [
       96
     ],
@@ -170,7 +170,7 @@
   {
     "id": 8,
     "name": "08 Light knights - trees and PETG interface",
-    "seconds": 14143,
+    "seconds": 14129,
     "pauses": [
       96
     ],
@@ -194,7 +194,7 @@
   {
     "id": 9,
     "name": "09 Light king and queen",
-    "seconds": 7573,
+    "seconds": 7554,
     "pauses": [
       121
     ],
@@ -218,7 +218,7 @@
   {
     "id": 10,
     "name": "10 Dark pawns, rooks and bishops",
-    "seconds": 24459,
+    "seconds": 24445,
     "pauses": [
       96
     ],
@@ -242,7 +242,7 @@
   {
     "id": 11,
     "name": "11 Dark knights - trees and PETG interface",
-    "seconds": 12413,
+    "seconds": 13864,
     "pauses": [
       96
     ],
@@ -260,13 +260,13 @@
     "count": 2,
     "red": 0,
     "ivory": 0,
-    "black": 41.85,
-    "petg": 5.65
+    "black": 49.36,
+    "petg": 5.9
   },
   {
     "id": 12,
     "name": "12 Dark king and queen",
-    "seconds": 7428,
+    "seconds": 7416,
     "pauses": [
       121
     ],

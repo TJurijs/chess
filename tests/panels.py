@@ -58,7 +58,6 @@ def read(f, num):
     assert [int(e.get("layer")) for e in entry.findall("pause_list/pause")] == [21]
     assert len(re.findall(r"(?m)^M400 U1\b", full)) == 1
     assert not tools.PATH.search(g[RIM].split("M400 U1")[0])
-    assert tools.MACRO in g[RIM], "Bed drop/return missing"
     zs = list(g)
     i = zs.index(RIM)
     assert zs[i - 1 : i + 4] == [PREV, RIM, *CAP], zs

@@ -257,7 +257,7 @@ def check(path, plate):
         for i, (z, L) in enumerate(layers.items(), 1)
         for _ in re.findall(r"(?m)^M400 U1\b", L)
     ]
-    assert events == [(stop, rim)] and tp.MACRO in layers[rim], events
+    assert events == [(stop, rim)], events
     assert not tp.PATH.search(layers[rim].split("M400 U1")[0])
     assert np.allclose(
         heights[: stop + 8], [0.20 + 0.12 * i for i in range(stop + 8)], atol=0.00005

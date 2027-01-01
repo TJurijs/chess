@@ -1,10 +1,10 @@
 # Building Forma
 
-The two 3MF files in the repository are the v1.0 release. All generated files go under `build/`, so you can compare a new build with the originals. The geometry build needs only the tracked source and Python packages. You can run it without a printer, a GitHub account or an existing 3MF.
+The editable 3MF in the repository contains all 12 plates. All generated files go under `build/`, so you can compare a new build with the original files. The geometry build needs only the tracked source and Python packages. You can run it without a printer, a GitHub account or an existing 3MF.
 
 ## Get the files
 
-Use Git LFS to download the two release projects if you plan to check them against the source. The [release page](https://github.com/TJurijs/chess/releases/tag/v1.0) also has complete downloads.
+Use Git LFS to download the release project if you plan to check it against the source. The [release page](https://github.com/TJurijs/chess/releases/tag/v1.0) also has complete downloads.
 
 ```sh
 git lfs install
@@ -35,19 +35,6 @@ This creates `build/START HERE - Chess.3mf`. To compare the file with the releas
 
 The generator creates fresh geometry for each unique part, then assigns it to the saved plate layouts. The plate coordinates, variable layer profiles and pause positions are calibrated together. If you change a height, check all three in Preview. Scaling the project also scales the hardware cavities.
 
-## Rebuild the pre-sliced project
-
-```powershell
-.\.venv\Scripts\python.exe -m src.slice
-.\.venv\Scripts\python.exe tests/verify.py build
-```
-
-The default Studio path is `C:\Program Files\Bambu Studio\bambu-studio.exe`. To use a different installation, pass `--studio "path/to/executable"` to `src.slice`. This runs the slicer locally. It never sends a print job.
-
-Bambu Studio uses a project-wide prime tower width. The first export keeps the 55 mm tower preset for the board. A second export re-slices only plate 11 with a 28 mm tower, 100% infill gap, 0.42 mm line width and rib wall off. The packager combines the native plate files, previews and metadata, then checks each G-code file against its Studio export. The result is `build/PRINT - Chess - P1S 0.4 - SuperTack.gcode.3mf`. Studio logs stay under `build/`.
-
-Predicted times, metadata and toolpaths can vary between slices. Inspect the result on your machine, particularly the board tower clearance and the supports under each knight's chin. Keep the saved PLA to PETG purge settings.
-
 ## Check the release
 
 ```powershell
@@ -55,7 +42,9 @@ Predicted times, metadata and toolpaths can vary between slices. Inspect the res
 .\.venv\Scripts\python.exe tests/verify.py
 ```
 
-The quick run needs only standard Python. It reads both 3MF archives and checks plate assignments, file checksums, hardware pauses, cooling, tower settings and material changeovers. The full run also checks the actual extrusion paths for board joints, hardware fit, checker alignment, tower clearance, nut covers and support contacts. Use `-v` for individual measurements.
+The quick run uses standard Python to check the editable project, including profiles, assignments and insertion pauses. The full run opens a temporary slice with Bambu Studio and verifies its layer stops, tower clearances, changeovers, hardware seats, board seams and knight supports. The slicer runs locally and never sends a print job. The temporary export is discarded when the checks finish.
+
+To test a rebuild, run `.\.venv\Scripts\python.exe tests/verify.py build`. Use `-v` for detailed measurements and `--studio "path/to/executable"` to specify another Bambu Studio installation. The standard P1S pause and 55 mm tower preset apply throughout the project.
 
 `tests/chin_reference.npz` contains two binary masks from the physical test design chosen for the knight. They provide a coverage reference for the sliced chin. Digital checks cannot establish the tolerances of another printer or batch of metal inserts. Run plates 01 and 02 before making the set.
 
@@ -65,4 +54,4 @@ The quick run needs only standard Python. It reads both 3MF archives and checks 
 .\.venv\Scripts\python.exe src/guide/make_guide.py
 ```
 
-The guide generator uses Segoe UI, Georgia and Consolas from the Windows Fonts directory. It writes `build/Chess - Print guide.pdf` and checks the six pages. [The plate summary](src/guide/summary.json) holds the published slice estimates. [The diagram data](src/guide/strips.json) describes the knight and support silhouette. Update these inputs and check the hardware instructions if you change the design.
+The guide generator uses Segoe UI, Georgia and Consolas from the Windows Fonts directory. It writes `build/Chess - Print guide.pdf` and checks the four pages. [The plate summary](src/guide/summary.json) holds the published slice estimates. [The diagram data](src/guide/strips.json) describes the knight and support silhouette. Update these inputs and check the hardware instructions if you change the design.

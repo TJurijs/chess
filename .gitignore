@@ -18,6 +18,5 @@ __pycache__/
 *.stl
 *.3mf
 !/START HERE - Chess.3mf
-!/PRINT - Chess - P1S 0.4 - SuperTack.gcode.3mf
 *.pdf
 !/Chess - Print guide.pdf

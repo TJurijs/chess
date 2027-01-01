@@ -114,8 +114,6 @@ def distance(n, x, y):
     return np.maximum(abs(x), 0.5 * abs(x) + np.sqrt(0.75) * abs(y))
 
 
-MACRO = "M400\nG91\nG1 Z80 F720\nG90\nM83\nM400\nM400 U1\nG91\nG1 Z-80 F600\nG90\nM83\nM400\n"
-
 # Width, bore, thickness, pocket width, depth, post diameter, rib grip.
 GEOM = {
     "W10": (29.80, 10.50, 2.30, 30.30, 2.50, 7.60, 29.65),

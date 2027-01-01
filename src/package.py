@@ -13,7 +13,6 @@ PROJECT = ROOT / "src" / "project"
 TEMPLATE = PROJECT / "template"
 OUTPUT = ROOT / "build"
 EDITABLE = "START HERE - Chess.3mf"
-PRINT = "PRINT - Chess - P1S 0.4 - SuperTack.gcode.3mf"
 MODEL = "Metadata/model_settings.config"
 PROFILE = "Metadata/project_settings.config"
 
