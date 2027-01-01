@@ -1,0 +1,290 @@
+[
+  {
+    "id": 1,
+    "name": "01 Board joint test - draft and dark PLA",
+    "seconds": 3991,
+    "pauses": [
+      21
+    ],
+    "heights": [
+      3.8
+    ],
+    "before": [
+      3.72
+    ],
+    "next": [
+      3.96
+    ],
+    "support": false,
+    "changes": 7,
+    "count": 2,
+    "red": 24.5,
+    "ivory": 0,
+    "black": 3.14,
+    "petg": 0
+  },
+  {
+    "id": 2,
+    "name": "02 Base test - M10 M12 M16",
+    "seconds": 4525,
+    "pauses": [
+      121
+    ],
+    "heights": [
+      14.6
+    ],
+    "before": [
+      14.48
+    ],
+    "next": [
+      14.72
+    ],
+    "support": false,
+    "changes": 0,
+    "count": 3,
+    "red": 22.18,
+    "ivory": 0,
+    "black": 0,
+    "petg": 0
+  },
+  {
+    "id": 3,
+    "name": "03 Board lower left - checks UP - marks DOWN",
+    "seconds": 19779,
+    "pauses": [
+      21
+    ],
+    "heights": [
+      3.8
+    ],
+    "before": [
+      3.72
+    ],
+    "next": [
+      3.96
+    ],
+    "support": false,
+    "changes": 3,
+    "count": 1,
+    "red": 0,
+    "ivory": 168.3,
+    "black": 19.84,
+    "petg": 0
+  },
+  {
+    "id": 4,
+    "name": "04 Board lower right - checks DOWN - marks UP",
+    "seconds": 19790,
+    "pauses": [
+      21
+    ],
+    "heights": [
+      3.8
+    ],
+    "before": [
+      3.72
+    ],
+    "next": [
+      3.96
+    ],
+    "support": false,
+    "changes": 4,
+    "count": 1,
+    "red": 0,
+    "ivory": 166.62,
+    "black": 20.02,
+    "petg": 0
+  },
+  {
+    "id": 5,
+    "name": "05 Board upper left - checks DOWN - marks UP",
+    "seconds": 19788,
+    "pauses": [
+      21
+    ],
+    "heights": [
+      3.8
+    ],
+    "before": [
+      3.72
+    ],
+    "next": [
+      3.96
+    ],
+    "support": false,
+    "changes": 4,
+    "count": 1,
+    "red": 0,
+    "ivory": 166.62,
+    "black": 20.02,
+    "petg": 0
+  },
+  {
+    "id": 6,
+    "name": "06 Board upper right - checks UP - marks DOWN",
+    "seconds": 19778,
+    "pauses": [
+      21
+    ],
+    "heights": [
+      3.8
+    ],
+    "before": [
+      3.72
+    ],
+    "next": [
+      3.96
+    ],
+    "support": false,
+    "changes": 3,
+    "count": 1,
+    "red": 0,
+    "ivory": 168.3,
+    "black": 19.84,
+    "petg": 0
+  },
+  {
+    "id": 7,
+    "name": "07 Light pawns, rooks and bishops",
+    "seconds": 25086,
+    "pauses": [
+      96
+    ],
+    "heights": [
+      11.6
+    ],
+    "before": [
+      11.48
+    ],
+    "next": [
+      11.72
+    ],
+    "support": false,
+    "changes": 0,
+    "count": 12,
+    "red": 0,
+    "ivory": 107.66,
+    "black": 0,
+    "petg": 0
+  },
+  {
+    "id": 8,
+    "name": "08 Light knights - trees and PETG interface",
+    "seconds": 14143,
+    "pauses": [
+      96
+    ],
+    "heights": [
+      11.6
+    ],
+    "before": [
+      11.48
+    ],
+    "next": [
+      11.72
+    ],
+    "support": true,
+    "changes": 10,
+    "count": 2,
+    "red": 0,
+    "ivory": 51.07,
+    "black": 0,
+    "petg": 5.9
+  },
+  {
+    "id": 9,
+    "name": "09 Light king and queen",
+    "seconds": 7573,
+    "pauses": [
+      121
+    ],
+    "heights": [
+      14.6
+    ],
+    "before": [
+      14.48
+    ],
+    "next": [
+      14.72
+    ],
+    "support": false,
+    "changes": 0,
+    "count": 2,
+    "red": 0,
+    "ivory": 28.97,
+    "black": 0,
+    "petg": 0
+  },
+  {
+    "id": 10,
+    "name": "10 Dark pawns, rooks and bishops",
+    "seconds": 24459,
+    "pauses": [
+      96
+    ],
+    "heights": [
+      11.6
+    ],
+    "before": [
+      11.48
+    ],
+    "next": [
+      11.72
+    ],
+    "support": false,
+    "changes": 0,
+    "count": 12,
+    "red": 0,
+    "ivory": 0,
+    "black": 103.22,
+    "petg": 0
+  },
+  {
+    "id": 11,
+    "name": "11 Dark knights - trees and PETG interface",
+    "seconds": 12413,
+    "pauses": [
+      96
+    ],
+    "heights": [
+      11.6
+    ],
+    "before": [
+      11.48
+    ],
+    "next": [
+      11.72
+    ],
+    "support": true,
+    "changes": 10,
+    "count": 2,
+    "red": 0,
+    "ivory": 0,
+    "black": 41.85,
+    "petg": 5.65
+  },
+  {
+    "id": 12,
+    "name": "12 Dark king and queen",
+    "seconds": 7428,
+    "pauses": [
+      121
+    ],
+    "heights": [
+      14.6
+    ],
+    "before": [
+      14.48
+    ],
+    "next": [
+      14.72
+    ],
+    "support": false,
+    "changes": 0,
+    "count": 2,
+    "red": 0,
+    "ivory": 0,
+    "black": 27.42,
+    "petg": 0
+  }
+]

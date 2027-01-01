@@ -1,0 +1,143 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<model unit="millimeter" xml:lang="en-US" xmlns="http://schemas.microsoft.com/3dmanufacturing/core/2015/02" xmlns:BambuStudio="http://schemas.bambulab.com/package/2021" xmlns:p="http://schemas.microsoft.com/3dmanufacturing/production/2015/06" requiredextensions="p">
+<metadata name="BambuStudio:3mfVersion">1</metadata>
+<metadata name="Application">BambuStudio-02.09.02.65</metadata><metadata name="Title">Forma | P1S | Weighted chess - P1S SuperTack - 12 plates</metadata><resources>
+<object id="104" p:UUID="7ff67e66-bf97-4b8f-9a85-cc6a241e48ef" type="model"><components>
+<component p:path="/3D/Objects/object_104.model" objectid="101" p:UUID="9738139a-7b97-47f5-8337-ef4c2422c9a2" transform="1 0 0 0 1 0 0 0 1 0 0 0"/>
+<component p:path="/3D/Objects/object_104.model" objectid="102" p:UUID="8e002bb5-7ee9-41aa-ba90-a20c4238aab6" transform="1 0 0 0 1 0 0 0 1 0 0 0"/>
+<component p:path="/3D/Objects/object_104.model" objectid="103" p:UUID="aeac9e9c-89d4-433a-a8cb-8e240eea1db3" transform="1 0 0 0 1 0 0 0 1 0 0 0"/>
+</components></object>
+<object id="108" p:UUID="d80d47c2-27bc-4f34-a728-c2e3923f3b8e" type="model"><components>
+<component p:path="/3D/Objects/object_108.model" objectid="105" p:UUID="37ccfdf0-44aa-4bdb-bf59-aa26248ff34e" transform="1 0 0 0 1 0 0 0 1 0 0 0"/>
+<component p:path="/3D/Objects/object_108.model" objectid="106" p:UUID="6c4d8485-ae93-4d90-85ae-0142620b2f34" transform="1 0 0 0 1 0 0 0 1 0 0 0"/>
+<component p:path="/3D/Objects/object_108.model" objectid="107" p:UUID="94586773-b621-4556-80c4-0427e57bb9db" transform="1 0 0 0 1 0 0 0 1 0 0 0"/>
+</components></object>
+<object id="203" p:UUID="89cb3fd3-7cdb-469a-8950-54db7dbf7f22" type="model"><components>
+<component p:path="/3D/Objects/object_203.model" objectid="201" p:UUID="6a15317e-26d0-4f93-8fb0-50c2bfc1c81a" transform="1 0 0 0 1 0 0 0 1 0 0 0"/>
+<component p:path="/3D/Objects/object_203.model" objectid="202" p:UUID="f468494c-506a-4464-a4ba-c234bc87ea09" transform="1 0 0 0 1 0 0 0 1 0 0 0"/>
+</components></object>
+<object id="206" p:UUID="c96b90c3-c764-4701-b427-6216a220ba65" type="model"><components>
+<component p:path="/3D/Objects/object_206.model" objectid="204" p:UUID="54322407-10ef-4e00-9a7f-0da0ea2d2436" transform="1 0 0 0 1 0 0 0 1 0 0 0"/>
+<component p:path="/3D/Objects/object_206.model" objectid="205" p:UUID="fa914eb6-dbad-4b2f-a4c3-0a88a2e506d3" transform="1 0 0 0 1 0 0 0 1 0 0 0"/>
+</components></object>
+<object id="209" p:UUID="b3a8052f-31ad-4d67-8242-cc27f5fea2d3" type="model"><components>
+<component p:path="/3D/Objects/object_209.model" objectid="207" p:UUID="ab61ad6f-c36f-4985-ac78-97d5de906756" transform="1 0 0 0 1 0 0 0 1 0 0 0"/>
+<component p:path="/3D/Objects/object_209.model" objectid="208" p:UUID="bc86287d-d177-46a0-8031-e1e60d881cae" transform="1 0 0 0 1 0 0 0 1 0 0 0"/>
+</components></object>
+<object id="305" p:UUID="b2cca07b-b4a9-4113-9457-80bb223bd1ad" type="model"><components>
+<component p:path="/3D/Objects/object_305.model" objectid="301" p:UUID="4feb429e-2812-44ce-9604-f946438ca947" transform="1 0 0 0 1 0 0 0 1 0 0 0"/>
+<component p:path="/3D/Objects/object_305.model" objectid="302" p:UUID="2d6fb5cb-3d48-4d42-be3a-d7bf22f2751a" transform="1 0 0 0 1 0 0 0 1 0 0 0"/>
+<component p:path="/3D/Objects/object_305.model" objectid="303" p:UUID="1377b8fe-f4d3-4407-8f5e-e86de65cdcb4" transform="1 0 0 0 1 0 0 0 1 0 0 0"/>
+<component p:path="/3D/Objects/object_305.model" objectid="304" p:UUID="ea3e34bf-6929-486f-bbc3-40d48bd7ccae" transform="1 0 0 0 1 0 0 0 1 0 0 0"/>
+</components></object>
+<object id="405" p:UUID="6ad62baf-8a4a-44dc-9c15-206a56cbbbb5" type="model"><components>
+<component p:path="/3D/Objects/object_405.model" objectid="401" p:UUID="e3100d27-1130-4b18-b0d0-faa100e5e0d1" transform="1 0 0 0 1 0 0 0 1 0 0 0"/>
+<component p:path="/3D/Objects/object_405.model" objectid="402" p:UUID="c9e64642-5a4b-43b0-aec1-b56d6c12393b" transform="1 0 0 0 1 0 0 0 1 0 0 0"/>
+<component p:path="/3D/Objects/object_405.model" objectid="403" p:UUID="1ce76a86-3918-47a7-8050-79e11c5b52b5" transform="1 0 0 0 1 0 0 0 1 0 0 0"/>
+<component p:path="/3D/Objects/object_405.model" objectid="404" p:UUID="0b7584f1-fcf1-4649-a62b-4915ef64ebb6" transform="1 0 0 0 1 0 0 0 1 0 0 0"/>
+</components></object>
+<object id="505" p:UUID="b95fee15-da6c-44df-a669-41135d6f5755" type="model"><components>
+<component p:path="/3D/Objects/object_505.model" objectid="501" p:UUID="032ada92-be5a-4c69-94cd-f7a14af719d0" transform="1 0 0 0 1 0 0 0 1 0 0 0"/>
+<component p:path="/3D/Objects/object_505.model" objectid="502" p:UUID="05ea972c-1c06-448e-bdea-58f0d2c2fefc" transform="1 0 0 0 1 0 0 0 1 0 0 0"/>
+<component p:path="/3D/Objects/object_505.model" objectid="503" p:UUID="7aecddc5-5d43-4776-9651-ee9043c86210" transform="1 0 0 0 1 0 0 0 1 0 0 0"/>
+<component p:path="/3D/Objects/object_505.model" objectid="504" p:UUID="0f2e8978-e99c-4879-bcd4-902707f86dd8" transform="1 0 0 0 1 0 0 0 1 0 0 0"/>
+</components></object>
+<object id="605" p:UUID="dc24da64-53e4-4057-8263-78e07708b68b" type="model"><components>
+<component p:path="/3D/Objects/object_605.model" objectid="601" p:UUID="4a6df87a-5975-4873-9e6e-d9ed8b15657d" transform="1 0 0 0 1 0 0 0 1 0 0 0"/>
+<component p:path="/3D/Objects/object_605.model" objectid="602" p:UUID="9de2b63d-ff1b-4c9e-a03c-02482e80141a" transform="1 0 0 0 1 0 0 0 1 0 0 0"/>
+<component p:path="/3D/Objects/object_605.model" objectid="603" p:UUID="f1fc1b87-dc55-48e6-96d9-e8cd0f6c0ebb" transform="1 0 0 0 1 0 0 0 1 0 0 0"/>
+<component p:path="/3D/Objects/object_605.model" objectid="604" p:UUID="491ad230-6b78-45ed-a6e0-d9286dc2e93e" transform="1 0 0 0 1 0 0 0 1 0 0 0"/>
+</components></object>
+<object id="703" p:UUID="3ab76e0c-d8ac-48f5-b4b4-1c40fc804427" type="model"><components>
+<component p:path="/3D/Objects/object_703.model" objectid="701" p:UUID="00beea4f-2d5d-44d7-b3a8-d1b4e13985c9" transform="1 0 0 0 1 0 0 0 1 0 0 0"/>
+<component p:path="/3D/Objects/object_703.model" objectid="702" p:UUID="a25d0d8b-28fb-44c1-9e30-705555400d72" transform="1 0 0 0 1 0 0 0 1 0 0 0"/>
+</components></object>
+<object id="706" p:UUID="ebbbf001-ed95-4c5d-bb42-5af6aa52d725" type="model"><components>
+<component p:path="/3D/Objects/object_706.model" objectid="704" p:UUID="3aaf3962-55b1-4439-b6c0-a6fed973e4b1" transform="1 0 0 0 1 0 0 0 1 0 0 0"/>
+<component p:path="/3D/Objects/object_706.model" objectid="705" p:UUID="e86ddc11-b536-4eae-9e11-c2d041f29989" transform="1 0 0 0 1 0 0 0 1 0 0 0"/>
+</components></object>
+<object id="709" p:UUID="1e1ef788-a47f-4cff-96e9-beaf6c611707" type="model"><components>
+<component p:path="/3D/Objects/object_709.model" objectid="707" p:UUID="8a6ad4cc-9e4e-450e-8010-a6568001d0f8" transform="1 0 0 0 1 0 0 0 1 0 0 0"/>
+<component p:path="/3D/Objects/object_709.model" objectid="708" p:UUID="62be8774-9504-4a47-8eeb-dfe2f274d5e1" transform="1 0 0 0 1 0 0 0 1 0 0 0"/>
+</components></object>
+<object id="804" p:UUID="18474867-68da-4724-85e9-7447f222ba7b" type="model"><components>
+<component p:path="/3D/Objects/object_804.model" objectid="801" p:UUID="7b096bc9-c6af-42c3-801d-a8ed03c8954f" transform="1 0 0 0 1 0 0 0 1 0 0 0"/>
+<component p:path="/3D/Objects/object_804.model" objectid="802" p:UUID="94c121b5-67b1-4903-bbac-4b2742103a4c" transform="1 0 0 0 1 0 0 0 1 0 0 0"/>
+<component p:path="/3D/Objects/object_804.model" objectid="803" p:UUID="74673672-8980-4aeb-b637-04a88e1cdd0b" transform="1 0 0 0 1 0 0 0 1 0 0 0"/>
+</components></object>
+<object id="903" p:UUID="3801da26-4dc5-4eca-9542-eeba2800e24f" type="model"><components>
+<component p:path="/3D/Objects/object_903.model" objectid="901" p:UUID="57b6873c-de3c-4e15-9c62-1984f6296489" transform="1 0 0 0 1 0 0 0 1 0 0 0"/>
+<component p:path="/3D/Objects/object_903.model" objectid="902" p:UUID="e0bbc7b8-e2cf-4499-9cdc-10ca63f78998" transform="1 0 0 0 1 0 0 0 1 0 0 0"/>
+</components></object>
+<object id="906" p:UUID="f523ee3b-b3a0-479d-981f-93eed9fa2d50" type="model"><components>
+<component p:path="/3D/Objects/object_906.model" objectid="904" p:UUID="ddfcc37d-7fa3-4a1e-a76f-c12d6b1180db" transform="1 0 0 0 1 0 0 0 1 0 0 0"/>
+<component p:path="/3D/Objects/object_906.model" objectid="905" p:UUID="a1d38586-9e96-4dac-9a58-751011b92c88" transform="1 0 0 0 1 0 0 0 1 0 0 0"/>
+</components></object>
+<object id="1003" p:UUID="8e049fb0-2d6b-401b-8383-45f71d0dd0e7" type="model"><components>
+<component p:path="/3D/Objects/object_1003.model" objectid="1001" p:UUID="f6df3608-9948-42fe-9858-0b408bda2f3a" transform="1 0 0 0 1 0 0 0 1 0 0 0"/>
+<component p:path="/3D/Objects/object_1003.model" objectid="1002" p:UUID="dda8759e-2eab-42aa-8c01-f1da7ae9c05e" transform="1 0 0 0 1 0 0 0 1 0 0 0"/>
+</components></object>
+<object id="1006" p:UUID="c17da470-9dd3-42cb-8757-8522c06654c4" type="model"><components>
+<component p:path="/3D/Objects/object_1006.model" objectid="1004" p:UUID="0100f63e-55d6-4f8b-94a7-ca00075052e8" transform="1 0 0 0 1 0 0 0 1 0 0 0"/>
+<component p:path="/3D/Objects/object_1006.model" objectid="1005" p:UUID="40e584ec-5786-49ea-90cb-2675512d4a71" transform="1 0 0 0 1 0 0 0 1 0 0 0"/>
+</components></object>
+<object id="1009" p:UUID="7396ebb3-99cc-46ab-8634-07e359f296f6" type="model"><components>
+<component p:path="/3D/Objects/object_1009.model" objectid="1007" p:UUID="3d48cb72-2768-45be-8289-40cab397ff23" transform="1 0 0 0 1 0 0 0 1 0 0 0"/>
+<component p:path="/3D/Objects/object_1009.model" objectid="1008" p:UUID="57730b3c-89e2-417c-9393-f25c286eb669" transform="1 0 0 0 1 0 0 0 1 0 0 0"/>
+</components></object>
+<object id="1104" p:UUID="7751451f-e192-4577-a519-1ac430a9719b" type="model"><components>
+<component p:path="/3D/Objects/object_1104.model" objectid="1101" p:UUID="dc195662-c4dc-48b6-80c7-064668dd012a" transform="1 0 0 0 1 0 0 0 1 0 0 0"/>
+<component p:path="/3D/Objects/object_1104.model" objectid="1102" p:UUID="9ea62f12-84c4-422b-8470-2daba1f4601c" transform="1 0 0 0 1 0 0 0 1 0 0 0"/>
+<component p:path="/3D/Objects/object_1104.model" objectid="1103" p:UUID="b7e588b6-8eb8-4ba0-80cf-201848ce832b" transform="1 0 0 0 1 0 0 0 1 0 0 0"/>
+</components></object>
+<object id="1203" p:UUID="3c6d6b52-96ea-466d-9637-a1a67a6facb5" type="model"><components>
+<component p:path="/3D/Objects/object_1203.model" objectid="1201" p:UUID="9be517d8-29be-4ef8-98b4-b8268bf8257f" transform="1 0 0 0 1 0 0 0 1 0 0 0"/>
+<component p:path="/3D/Objects/object_1203.model" objectid="1202" p:UUID="0eed8762-44a9-4f76-a863-0ee0a730d0c3" transform="1 0 0 0 1 0 0 0 1 0 0 0"/>
+</components></object>
+<object id="1206" p:UUID="a391b01c-72ec-4e6e-bdc9-ed631389328e" type="model"><components>
+<component p:path="/3D/Objects/object_1206.model" objectid="1204" p:UUID="f30e0d67-0b4f-44c3-a9cd-83592f6fc70e" transform="1 0 0 0 1 0 0 0 1 0 0 0"/>
+<component p:path="/3D/Objects/object_1206.model" objectid="1205" p:UUID="c1d5ff0c-893b-40bd-a579-280a902fd923" transform="1 0 0 0 1 0 0 0 1 0 0 0"/>
+</components></object>
+</resources><build p:UUID="1ce861b0-69f3-4487-bd8f-8399456495dd">
+<item objectid="104" p:UUID="473c7b8c-6d95-429e-af46-c07598534f6c" transform="1 0 0 0 1 0 0 0 1 107.0000 128.0000 0" printable="1"/>
+<item objectid="108" p:UUID="0a59d2aa-f6d3-490f-bac3-1b2227182c6f" transform="1 0 0 0 1 0 0 0 1 183.0000 128.0000 0" printable="1"/>
+<item objectid="203" p:UUID="b1f7ac3d-ba63-4a76-8d3a-0f28b9a5c64b" transform="1 0 0 0 1 0 0 0 1 387.2000 128.0000 0" printable="1"/>
+<item objectid="206" p:UUID="b9b26b22-413d-4891-9ba1-ed04d68aaa9e" transform="1 0 0 0 1 0 0 0 1 435.2000 128.0000 0" printable="1"/>
+<item objectid="209" p:UUID="7e47aaba-23a4-4e1f-941c-6d0915fc6043" transform="1 0 0 0 1 0 0 0 1 483.2000 128.0000 0" printable="1"/>
+<item objectid="305" p:UUID="42081574-cb4d-4390-915f-98ac184ab759" transform="1 0 0 0 1 0 0 0 1 864.4000 250.0000 0" printable="1"/>
+<item objectid="405" p:UUID="124190aa-49e9-49c8-bd13-9ec0746238a6" transform="1 0 0 0 1 0 0 0 1 1171.6000 250.0000 0" printable="1"/>
+<item objectid="505" p:UUID="2ffebbb2-862f-48c9-b32e-798ca3b9c91a" transform="1 0 0 0 1 0 0 0 1 250.0000 -57.2000 0" printable="1"/>
+<item objectid="605" p:UUID="1577f495-b3db-45e9-ac06-3cd9128b28f1" transform="1 0 0 0 1 0 0 0 1 557.2000 -57.2000 0" printable="1"/>
+<item objectid="703" p:UUID="32bca8a4-77e2-4830-81ff-faa4fa1ef8cb" transform="1 0 0 0 1 0 0 0 1 679.4000 -245.2000 0" printable="1"/>
+<item objectid="703" p:UUID="f8dedfd6-ea61-4772-8822-7455920859c9" transform="1 0 0 0 1 0 0 0 1 679.4000 -203.2000 0" printable="1"/>
+<item objectid="703" p:UUID="0c112a56-c39b-4b81-b52b-850bdec2ea9d" transform="1 0 0 0 1 0 0 0 1 721.4000 -245.2000 0" printable="1"/>
+<item objectid="703" p:UUID="61eacd3d-80d1-4b76-86e3-a978e68fb701" transform="1 0 0 0 1 0 0 0 1 721.4000 -203.2000 0" printable="1"/>
+<item objectid="703" p:UUID="20a658a9-7e51-4e7e-ae67-ebe9809a8df7" transform="1 0 0 0 1 0 0 0 1 763.4000 -245.2000 0" printable="1"/>
+<item objectid="703" p:UUID="ba80ca43-ec37-4092-aaba-5c1632acfe13" transform="1 0 0 0 1 0 0 0 1 763.4000 -203.2000 0" printable="1"/>
+<item objectid="703" p:UUID="a4eb8b5f-dfa1-4e31-9487-a4857f630884" transform="1 0 0 0 1 0 0 0 1 805.4000 -245.2000 0" printable="1"/>
+<item objectid="703" p:UUID="103d8137-2fa0-4f8d-9219-ab12a353c220" transform="1 0 0 0 1 0 0 0 1 805.4000 -203.2000 0" printable="1"/>
+<item objectid="706" p:UUID="2de6625a-fada-4835-a1ac-5236f5653aba" transform="1 0 0 0 1 0 0 0 1 677.4000 -158.2000 0" printable="1"/>
+<item objectid="706" p:UUID="25bcace4-436e-424d-83ba-c855dab2bbe9" transform="1 0 0 0 1 0 0 0 1 807.4000 -158.2000 0" printable="1"/>
+<item objectid="709" p:UUID="3db7f038-5955-4133-b592-0467b6bbd1be" transform="1 0 0 0 1 0 0 0 1 720.4000 -158.2000 0" printable="1"/>
+<item objectid="709" p:UUID="b596c85d-7d64-4ed7-84ee-98c1444d6fe1" transform="1 0 0 0 1 0 0 0 1 764.4000 -158.2000 0" printable="1"/>
+<item objectid="804" p:UUID="c8f55cb2-7f16-4918-98ab-7cfa9bbd4e91" transform="1 0 0 0 1 0 0 0 1 1007.6000 -179.2000 0" printable="1"/>
+<item objectid="804" p:UUID="5e9900ba-571a-4257-b6ac-ea80bd256c50" transform="1 0 0 0 1 0 0 0 1 1087.6000 -179.2000 0" printable="1"/>
+<item objectid="903" p:UUID="ccd387e1-a962-4e97-88a3-8829c85b40cd" transform="1 0 0 0 1 0 0 0 1 103.0000 -486.4000 0" printable="1"/>
+<item objectid="906" p:UUID="7334bde0-6be2-4cb6-a165-8004e8cfe0df" transform="1 0 0 0 1 0 0 0 1 153.0000 -486.4000 0" printable="1"/>
+<item objectid="1003" p:UUID="e48b31d3-5ea2-4119-b073-bc8afd927ac6" transform="1 0 0 0 1 0 0 0 1 372.2000 -552.4000 0" printable="1"/>
+<item objectid="1003" p:UUID="5526cb8f-d697-4b98-b3ed-7faaf93b3979" transform="1 0 0 0 1 0 0 0 1 372.2000 -510.4000 0" printable="1"/>
+<item objectid="1003" p:UUID="26cbe3b2-5e20-4af7-ac4b-3b0961a2b337" transform="1 0 0 0 1 0 0 0 1 414.2000 -552.4000 0" printable="1"/>
+<item objectid="1003" p:UUID="61a34f55-ac1c-46a6-b661-9196d3237398" transform="1 0 0 0 1 0 0 0 1 414.2000 -510.4000 0" printable="1"/>
+<item objectid="1003" p:UUID="bbc34691-b7af-4af1-9aec-056b3e0c623e" transform="1 0 0 0 1 0 0 0 1 456.2000 -552.4000 0" printable="1"/>
+<item objectid="1003" p:UUID="5deaa55c-7dce-47a8-942b-39697a50d31e" transform="1 0 0 0 1 0 0 0 1 456.2000 -510.4000 0" printable="1"/>
+<item objectid="1003" p:UUID="37bd8d01-0b08-4c86-a546-1769c6f360d3" transform="1 0 0 0 1 0 0 0 1 498.2000 -552.4000 0" printable="1"/>
+<item objectid="1003" p:UUID="f20982ef-a01a-41bb-818b-0876e687d533" transform="1 0 0 0 1 0 0 0 1 498.2000 -510.4000 0" printable="1"/>
+<item objectid="1006" p:UUID="255c8e24-b273-4fc4-892a-89d727d8bba5" transform="1 0 0 0 1 0 0 0 1 370.2000 -465.4000 0" printable="1"/>
+<item objectid="1006" p:UUID="2d858607-698c-4edb-a563-e1b62517435c" transform="1 0 0 0 1 0 0 0 1 500.2000 -465.4000 0" printable="1"/>
+<item objectid="1009" p:UUID="d63a06ae-142a-45fc-b4e8-8d598babf44b" transform="1 0 0 0 1 0 0 0 1 413.2000 -465.4000 0" printable="1"/>
+<item objectid="1009" p:UUID="fc5c41e8-f9ba-4221-ba0d-f4e32970e7d5" transform="1 0 0 0 1 0 0 0 1 457.2000 -465.4000 0" printable="1"/>
+<item objectid="1104" p:UUID="bb400a9f-722a-4c5c-9f46-a824023f4613" transform="1 0 0 0 1 0 0 0 1 700.4000 -486.4000 0" printable="1"/>
+<item objectid="1104" p:UUID="3a4e0282-6e34-4a01-9f34-0ab58cbe278a" transform="1 0 0 0 1 0 0 0 1 780.4000 -486.4000 0" printable="1"/>
+<item objectid="1203" p:UUID="96fa075d-f326-4b93-8ed2-c78c75f00efa" transform="1 0 0 0 1 0 0 0 1 1024.6000 -486.4000 0" printable="1"/>
+<item objectid="1206" p:UUID="02d35f62-69e9-4e79-aac7-9f899107342e" transform="1 0 0 0 1 0 0 0 1 1074.6000 -486.4000 0" printable="1"/>
+</build></model>
